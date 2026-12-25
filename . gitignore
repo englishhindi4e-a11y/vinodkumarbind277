@@ -1,0 +1,8 @@
+
+.env
+client_secret.json
+token.json
+bot_state.db
+downloads/
+logs/
+pycache/
