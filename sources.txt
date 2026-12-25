@@ -1,0 +1,7 @@
+# यहाँ एक लाइन में एक YouTube चैनल URL, वेबसाइट URL, या चैनल का नाम लिखें।
+# # से शुरू होने वाली लाइनें इग्नोर होंगी।
+# उदाहरण (चालू करने के लिए आगे से # हटाएँ या manager.py add का उपयोग करें):
+
+# https://www.youtube.com/@TechnoGamerzOfficial
+# https://www.rockstargames.com/
+# Techno Gamerz
